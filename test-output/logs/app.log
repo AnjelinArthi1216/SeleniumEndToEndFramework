@@ -1,0 +1,28 @@
+2025-08-10 18:15:56 [main] INFO  utils.LoggerUtils - Entered the following details for registrationtestng, RandomName7900, RandomLastName27878
+2025-08-10 18:15:56 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:15:56 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:15:56 [main] INFO  utils.LoggerUtils - Error message for invalid email format displayed as expected!
+2025-08-10 18:15:57 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail289@gmail.com, RandomName7900, RandomLastName27878
+2025-08-10 18:15:57 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:15:57 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:15:59 [main] INFO  utils.LoggerUtils - Test RegisterwithInvalidEmail is successfully
+2025-08-10 18:16:00 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail327@gmail.com,  , RandomLastName27878
+2025-08-10 18:16:00 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:00 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:00 [main] INFO  utils.LoggerUtils - Error message for empty firstname displayed as expected!
+2025-08-10 18:16:01 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail327@gmail.com, RandomName7900, RandomLastName27878
+2025-08-10 18:16:01 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:01 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:02 [main] INFO  utils.LoggerUtils - Test RegisterwithNoFirstName is successfully
+2025-08-10 18:16:03 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail433@gmail.com, RandomName7900, RandomLastName27878
+2025-08-10 18:16:04 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:04 [main] INFO  utils.LoggerUtils - Password entered:abcd
+2025-08-10 18:16:04 [main] INFO  utils.LoggerUtils - Error message for password mismatch displayed as expected!
+2025-08-10 18:16:04 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail433@gmail.com, RandomName7900, RandomLastName27878
+2025-08-10 18:16:05 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:05 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:06 [main] INFO  utils.LoggerUtils - Test RegisterwithUnmatchPassword is successfully
+2025-08-10 18:16:07 [main] INFO  utils.LoggerUtils - Entered the following details for registrationrandomemail122@gmail.com, RandomName7900, RandomLastName27878
+2025-08-10 18:16:07 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:07 [main] INFO  utils.LoggerUtils - Password entered:abcd1234
+2025-08-10 18:16:09 [main] INFO  utils.LoggerUtils - Test RegisterwithValidInformation is successfully
