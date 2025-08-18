@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-08-10T18:15:54 IST" name="Suite" finished-at="2025-08-10T18:16:09 IST" duration-ms="15554">
+  <suite started-at="2025-08-18T23:19:20 IST" name="Suite" finished-at="2025-08-18T23:19:39 IST" duration-ms="18505">
     <groups>
     </groups>
-    <test started-at="2025-08-10T18:15:54 IST" name="Test" finished-at="2025-08-10T18:16:09 IST" duration-ms="15554">
+    <test started-at="2025-08-18T23:19:20 IST" name="Test" finished-at="2025-08-18T23:19:39 IST" duration-ms="18505">
       <class name="tests.AllRegistrationTests">
-        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:15:54 IST" name="beforeEachTestSetup" finished-at="2025-08-10T18:15:54 IST" duration-ms="12" status="PASS">
+        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:20 IST" name="beforeEachTestSetup" finished-at="2025-08-18T23:19:20 IST" duration-ms="13" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,11 +18,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeEachTestSetup -->
-        <test-method signature="RegisterwithInvalidEmail()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:15:54 IST" name="RegisterwithInvalidEmail" finished-at="2025-08-10T18:15:59 IST" duration-ms="5134" status="PASS">
+        <test-method signature="RegisterwithInvalidEmail()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:20 IST" name="RegisterwithInvalidEmail" finished-at="2025-08-18T23:19:26 IST" duration-ms="5699" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- RegisterwithInvalidEmail -->
-        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:15:59 IST" name="beforeEachTestSetup" finished-at="2025-08-10T18:15:59 IST" duration-ms="0" status="PASS">
+        <test-method signature="RegisterwithNoFirstName()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:26 IST" name="RegisterwithNoFirstName" finished-at="2025-08-18T23:19:30 IST" duration-ms="4450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterwithNoFirstName -->
+        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:26 IST" name="beforeEachTestSetup" finished-at="2025-08-18T23:19:26 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -33,11 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeEachTestSetup -->
-        <test-method signature="RegisterwithNoFirstName()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:15:59 IST" name="RegisterwithNoFirstName" finished-at="2025-08-10T18:16:02 IST" duration-ms="3461" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- RegisterwithNoFirstName -->
-        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:16:02 IST" name="beforeEachTestSetup" finished-at="2025-08-10T18:16:02 IST" duration-ms="0" status="PASS">
+        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:30 IST" name="beforeEachTestSetup" finished-at="2025-08-18T23:19:30 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -48,11 +48,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeEachTestSetup -->
-        <test-method signature="RegisterwithUnmatchPassword()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:16:02 IST" name="RegisterwithUnmatchPassword" finished-at="2025-08-10T18:16:06 IST" duration-ms="3580" status="PASS">
+        <test-method signature="RegisterwithUnmatchPassword()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:30 IST" name="RegisterwithUnmatchPassword" finished-at="2025-08-18T23:19:35 IST" duration-ms="4724" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- RegisterwithUnmatchPassword -->
-        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:16:06 IST" name="beforeEachTestSetup" finished-at="2025-08-10T18:16:06 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="beforeEachTestSetup(java.lang.reflect.Method)[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:35 IST" name="beforeEachTestSetup" finished-at="2025-08-18T23:19:35 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -63,11 +63,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- beforeEachTestSetup -->
-        <test-method signature="RegisterwithValidInformation()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:16:06 IST" name="RegisterwithValidInformation" finished-at="2025-08-10T18:16:09 IST" duration-ms="2933" status="PASS">
+        <test-method signature="RegisterwithValidInformation()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:35 IST" name="RegisterwithValidInformation" finished-at="2025-08-18T23:19:38 IST" duration-ms="3114" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- RegisterwithValidInformation -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-10T18:16:09 IST" name="tearDown" finished-at="2025-08-10T18:16:09 IST" duration-ms="349" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AllRegistrationTests@3e6ef8ad]" started-at="2025-08-18T23:19:38 IST" name="tearDown" finished-at="2025-08-18T23:19:39 IST" duration-ms="409" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
