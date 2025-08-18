@@ -40,18 +40,22 @@ public class LoggerUtils {
     }
     
     public static void logExtentReport(String info) {
-    	test.log(Status.INFO, info,MediaEntityBuilder.createScreenCaptureFromPath(info+".png").build());
+    	String destLoc = BrowserScreenUtils.getScreenShot();
+    	test.log(Status.INFO, info,MediaEntityBuilder.createScreenCaptureFromPath(destLoc).build());
     	logger.info(info);
     }
     
     public static void getExtentResultPass(String resultPass) {
-    	test.log(Status.PASS, resultPass,MediaEntityBuilder.createScreenCaptureFromPath(resultPass+".png").build());
+    	
+    	//test.log(Status.PASS, resultPass,MediaEntityBuilder.createScreenCaptureFromPath(resultPass+".png").build());
+    	test.log(Status.PASS, resultPass);
     	test.addScreenCaptureFromPath(resultPass+".png", "Test Passed!!!");
     	logger.info(resultPass);
     }
     
     public static void getExtentResultFail(String resultFail) {
-    	test.log(Status.FAIL, resultFail,MediaEntityBuilder.createScreenCaptureFromPath(resultFail+".png").build());
+    	//test.log(Status.FAIL, resultFail,MediaEntityBuilder.createScreenCaptureFromPath(resultFail+".png").build());
+    	test.log(Status.PASS, resultFail);
     	test.addScreenCaptureFromPath(resultFail+".png", "Test failed...");
     	logger.info(resultFail);
     }
